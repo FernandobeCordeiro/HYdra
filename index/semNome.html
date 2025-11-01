@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hydra</title>
+  <style>
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    .pontos {
+      padding: 60px 10%;
+    }
+
+    .pontos h2 {
+      color: #ff7b00;
+      letter-spacing: 2px;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .linha {
+      width: 120px;
+      height: 2px;
+      background-color: #ff7b00;
+      margin: 0 auto 40px;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .card {
+      background-color: #111;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card img {
+      width: 60px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      color: #ff7b00;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #ccc;
+      line-height: 1.5;
+    }
+
+    /* 🔸 Centraliza os cards da seção ETAPAS DO PROJETO */
+    .etapas {
+      padding: 60px 10%;
+    }
+
+    .etapas h2 {
+      color: #ff7b00;
+      letter-spacing: 2px;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .etapas .cards-etapas {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .etapas {
+  background-color: #000;
+  padding: 60px 10%;
+  color: #fff;
+  text-align: center;
+}
+
+.etapas h2 {
+  color: #ff7b00;
+  font-size: 32px;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.etapas .linha {
+  width: 150px;
+  height: 2px;
+  background-color: #ff7b00;
+  margin: 0 auto 30px;
+}
+
+.etapas .descricao {
+  color: #ccc;
+  max-width: 800px;
+  margin: 0 auto 50px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.etapas-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.etapa {
+  text-align: center;
+}
+
+.etapa h3 {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+.box {
+  background-color: #ff7b00;
+  border: 2px solid #ff7b00;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.box img {
+  width: 50px;
+  height: 50px;
+  filter: invert(1);
+}
+
+.box:hover {
+  transform: translateY(-8px);
+  background-color: #ff9b1a;
+  border-color: #ff9b1a;
+}
+
+  </style>
+</head>
+<body>
+  <h1><strong><span style="color: #ff7b00;">HYDRA</span></strong></h1>
+
+  <h2><strong><span style="color: #ff7b00;">QUEM SOMOS?</span></strong></h2>
+  <p>A <strong><span style="color: rebeccapurple;">HYDRA</span></strong> é uma família de rua criada em 21 de janeiro de 2025.<br>Se destaca pelo seu espírito de
+  união e pela determinação em crescer e prosperar juntos. Os membros da <strong><span style="color: rebeccapurple;">HYDRA</span></strong> valorizam o
+  trabalho em equipe <br> , buscando sempre oportunidades para melhorar suas vidas e alcançar o
+sucesso financeiro. <br>
+Tivemos a oportunidade de iniciar mais uma vez nossa jornada na cidade do <strong>LowPixel</strong>, recebendo o
+impulso da administração da cidade e contribuindo para identificar bugs e erros, o que trouxe uma <br>
+<br> grande diversidade de experiências aos membros do grupo.
+Agora, com essa nova fase, apresentamos um projeto para ser analisado pela equipe staff, com o
+objetivo de fortalecer ainda mais a presença e a proposta da <strong><span style="color: rebeccapurple;">HYDRA</span></strong> na cidade.</p>
+  <h1><strong><span style="color: #ff7b00;">DESCRIÇÃO DO PROJETO</span></strong></h1>
+  <p>A <strong><span style="color: rebeccapurple;">HYDRA</span></strong> nasceu com o propósito de dominar o cenário criminal e impor respeito por onde passa, Nossa visão é alcançar o topo do crime,
+destacando-nos entre as facções mais
+temidas da cidade, criando rivalidades
+intensas e levando o caos à polícia
+sempre que for necessário. <br> Com sangue frio e lealdade, formando
+alianças estratégicas que fortalecem
+nossa estrutura, garantindo que cada
+produto fabricado circule pelas ruas
+com poder e influência.
+<br> A <strong>
+    <span style="color: rebeccapurple;">HYDRA</span>
+</strong> não apenas participa do
+jogo nós ditamos as regras.</p>
+
+  <!-- PONTOS PRINCIPAIS -->
+  <section class="pontos">
+    <h2>PONTOS PRINCIPAIS</h2>
+    <div class="linha"></div>
+
+    <div class="cards">
+      <div class="card">
+        <img src="Fuzil.png" alt="Objetivo">
+        <h3>Objetivo Principal</h3>
+        <p>O grupo tem como foco construir
+seu nome na cidade e conquistar
+reconhecimento, executando
+ações ousadas e de alto risco
+que demonstram sua força e
+presença no cenário criminal.
+Além disso, busca comercializar
+seus produtos de forma
+estratégica e inovadora,
+garantindo sempre lucro,
+influência e respeito nas ruas.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/860/860784.png" alt="Cenário do crime">
+        <h3>Cenário do crime</h3>
+        <p>A facção se destaca nas ruas
+com uma presença marcante no
+mundo lowrider. Seus membros
+são bem treinados e prontos
+para qualquer confronto, seja
+com a polícia ou com grupos
+rivais, elevando a tensão e a
+disputa pelo domínio do cenário
+ilegal.
+</p>
+      </div>
+
+      <div class="card">
+        <img src="Rec.png" alt="Recrutamento">
+        <h3>Recrutamento</h3>
+        <p>A partir de agora o grupo vai
+ser no modo real nada de
+moleza.
+Quem quiser entrar na
+família vai ter que provar no
+asfalto que merece o nome.
+Mostra tuas táticas, tua
+visão.
+Aqui só entra quem tem
+esforço, lealdade e
+presença nas ruas.
+</p>
+      </div>
+
+      <div class="card">
+        <img src="money.png" alt="União e Sucesso">
+        <h3>União e Busca pelo Sucesso</h3>
+        <p>O grupo é marcado pela
+união e pelo trampo em
+equipe.
+A gente corre junto pra
+crescer, prosperar e fazer o
+nome ficar pesado nas ruas.
+Sempre buscando evoluir,
+melhorar de vida e
+conquistar o respeito e o
+dinheiro.
+</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ETAPAS DO PROJETO -->
+  <section class="etapas">
+    <h2><strong>ETAPAS DO PROJETO</strong></h2>
+    <div class="linha"></div>
+
+    <div class="cards-etapas">
+      <div class="card">
+        <h3>Pesquisa</h3>
+        <p>Os <strong>HYDRA</strong>Os <strong>HYDRA</strong> vão se
+informar pelas ruas da
+cidade, observando os
+pontos e focos de
+movimento das vendas
+ilícitas e contatos com as
+cúpulas. A ideia é conhecer
+o terreno antes de dominar
+ele, sempre atentos ao que
+rola em cada canto da city.</p>
+      </div>
+
+      <div class="card">
+        <h3>Desenvolvimento</h3>
+        <p>Com base nessa pesquisa, o
+grupo vai se firmar em um
+setor da cidade, criando
+uma área totalmente sua
+território fechado, onde
+facção rival não encosta. Os
+<strong>HYDRA</strong> crescem na
+calma, com visão e
+estratégia.
+</p>
+      </div>
+
+      <div class="card">
+        <h3>Produção</h3>
+        <p>A produção é uma das
+etapas mais importantes da
+estrutura. É nela que o
+grupo mantém o poder, o
+respeito e o dinheiro
+girando. Cada passo é
+planejado pra fortalecer a
+influência e garantir posição no topo das ruas.</p>
+      </div>
+
+      <div class="card">
+        <h3>Entrega Final</h3>
+        <p>A entrega é o momento
+mais tenso e lucrativo da
+operação. Depois de dias de
+preparo, coleta e trampo
+sujo, chega a hora de botar
+o produto nas ruas. É nesse
+instante que os <strong>HYDRA</strong>
+mostram quem tem controle
+e quem só faz barulho.</p>
+      </div>
+    </div>
+  </section>
+
+      <section class="etapas">
+  <h2>ETAPAS DO PROJETO</h2>
+  <div class="linha"></div>
+  <p class="descricao">
+    Atuação da <strong>Hydra</strong>: exploramos a cidade para mapear movimentações e contatos,
+    estabelecemos território seguro, organizamos a produção de forma estratégica e, na entrega final,
+    reforçamos o controle, o poder e o lucro nas ruas.
+  </p>
+
+  <div class="etapas-container">
+    <div class="etapa">
+      <div class="box">
+        <img src="https://cdn-icons-png.flaticon.com/512/64/64673.png" alt="Pesquisa">
+      </div>
+      <h3>01. PESQUISA</h3>
+    </div>
+
+    <div class="etapa">
+      <div class="box">
+        <img src="planilha.png" alt="Desenvolvimento">
+      </div>
+      <h3>02. DESENVOLVIMENTO</h3>
+    </div>
+
+    <div class="etapa">
+      <div class="box">
+        <img src="confi.png" alt="Produção">
+      </div>
+      <h3>03. PRODUÇÃO</h3>
+    </div>
+
+    <div class="etapa">
+      <div class="box">
+        <img src="https://cdn-icons-png.flaticon.com/512/845/845646.png" alt="Entrega Final">
+      </div>
+      <h3>04. ENTREGA FINAL</h3>
+    </div>
+  </div>
+</section>
+        <h1 style="text-align: center;"><strong><span style="color: #ff7b00;">MUITO OBRIGADO</span></strong></h1>
+
+        <h2 style="text-align: center;"><strong><u>Fernando Cordeiro</u></strong></h2>
+
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+</body>
+</html>
